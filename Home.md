@@ -1,4 +1,4 @@
-This software allows taking screenshots of the clients (Remote-monitoring-software-client), the client can run silently in the background by uncommenting:  
+This software allows taking screenshots of the clients (Remote-monitoring-software-client: https://github.com/Enkthos/Remote-monitoring-software-client), the client can run silently in the background by uncommenting:  
 
 //HWND consoleWindow = GetConsoleWindow();
 //ShowWindow(consoleWindow, SW_HIDE);
@@ -9,4 +9,4 @@ Preview of the software:
 
 To DO:
 
-keep track of connected clients and historial. 
+keep track of connected clients and history. 
